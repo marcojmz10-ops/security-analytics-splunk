@@ -1,0 +1,4 @@
+# Ignore large/generated artifacts
+*.log
+/screenshots/*.psd
+/.DS_Store
