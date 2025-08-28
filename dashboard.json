@@ -1,0 +1,18 @@
+{
+    "type": "splunk.table",
+    "options": {
+        "count": 20,
+        "dataOverlayMode": "none",
+        "drilldown": "none",
+        "showRowNumbers": false,
+        "showInternalFields": false
+    },
+    "dataSources": {
+        "primary": "ds_jp1Kyeyp"
+    },
+    "title": "Peak traffic hours",
+    "context": {},
+    "containerOptions": {},
+    "showProgressBar": true,
+    "showLastUpdated": false
+}
